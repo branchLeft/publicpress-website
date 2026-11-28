@@ -45,17 +45,21 @@ export function Prices(): React.JSX.Element {
               <h3>Professional</h3>
               <p className="amount">from £65</p>
               <p className="per">a month, or from £650 a year</p>
+              {/* DRAFT wording by an agent, for the owner to rewrite before merge (owner's answer to Q16, 28 Nov 2026). */}
               <p>
-                Everything in {ENTRY_TIER}. A dedicated machine running only your Ghost site. Up to
-                100,000 newsletter sends a month, or commit to more at-cost, or dynamic pricing over
-                that amount. Priority support, guided onboarding and 1 hour of hands-on help each
-                month.
+                Everything in {ENTRY_TIER}. More room for your site, growing as it does. Your own
+                theme, more staff users, restore to any point in the last 30 days, and Ghost
+                upgrades that reach you last, with notice. Up to 100,000 newsletter sends a month,
+                or commit to more at-cost, or dynamic pricing over that amount. Priority support,
+                guided onboarding and 1 hour of hands-on help each month, carried over for up to
+                three months.
               </p>
             </div>
             <div className="price">
               <h3>Bespoke work</h3>
               <p className="amount">£65/hr</p>
               <p className="per">or negotiable rates for public interest work</p>
+              {/* DRAFT wording by an agent, for the owner to rewrite before merge (owner's answer to Q16, 28 Nov 2026). Needs the owner's wording: bespoke themes are Professional-only. */}
               <p>
                 Themes, features, integrations and migrations. Substantial onboarding work can be
                 done at reduced rates for larger committed spend.

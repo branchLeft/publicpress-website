@@ -238,6 +238,7 @@ export function Dialogs(): React.JSX.Element {
           Ghost site via PublicPress. We provide support for picking the right one for you in the
           onboarding journey.
         </p>
+        {/* DRAFT wording by an agent, for the owner to rewrite before merge (owner's answer to Q16, 28 Nov 2026). Needs the owner's wording: bespoke themes are Professional-only. */}
         <AnchoredHeading as="h3" id="bespoke-theme">
           A bespoke theme that's authentically your identity
         </AnchoredHeading>

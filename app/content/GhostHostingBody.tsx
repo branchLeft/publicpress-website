@@ -79,6 +79,7 @@ export function GhostHostingBody(): React.JSX.Element {
               Your design, your address.
             </AnchoredHeading>
             <div>
+              {/* DRAFT wording by an agent, for the owner to rewrite before merge (owner's answer to Q16, 28 Nov 2026). Needs the owner's wording: bespoke themes are Professional-only. */}
               <p>
                 Pick a standard theme and make it yours, or have one designed around you. Use your
                 own domain, or a free publicpress.co.uk address.
