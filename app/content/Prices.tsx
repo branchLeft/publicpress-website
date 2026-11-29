@@ -45,14 +45,13 @@ export function Prices(): React.JSX.Element {
               <h3>Professional</h3>
               <p className="amount">from £65</p>
               <p className="per">a month, or from £650 a year</p>
-              {/* DRAFT: the owner approved this wording on 29 Nov 2026, except the theme sentence, which waits on their note that a bespoke theme is chargeable work. */}
               <p>
                 Everything in {ENTRY_TIER}. More room for your site, growing as it does. Restore to
                 any point in the last 30 days, and Ghost upgrades that reach you last. Custom
-                themes, either one we create and manage for you or one you bring yourself. Up to
-                100,000 newsletter sends a month, or commit to more at-cost, or dynamic pricing over
-                that amount. Priority support, guided onboarding and 1 hour of hands-on help each
-                month, carried over for up to three months.
+                themes: bring your own, or have one created and managed for you at our bespoke rate.
+                Up to 100,000 newsletter sends a month, or commit to more at-cost, or dynamic
+                pricing over that amount. Priority support, guided onboarding and 1 hour of hands-on
+                help each month, carried over for up to three months.
               </p>
             </div>
             <div className="price">
