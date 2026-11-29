@@ -222,7 +222,7 @@ export function Dialogs(): React.JSX.Element {
         <p>
           {ENTRY_TIER} includes support by email, access to our client portal and documentation.
           Professional adds priority support, guided onboarding and 1 hour of hands-on help each
-          month.
+          month, and an unused hour carries over for up to three months.
         </p>
         <p className="end">
           <RegisterLink />
@@ -238,11 +238,12 @@ export function Dialogs(): React.JSX.Element {
           Ghost site via PublicPress. We provide support for picking the right one for you in the
           onboarding journey.
         </p>
-        {/* DRAFT wording by an agent, for the owner to rewrite before merge (owner's answer to Q16, 28 Nov 2026). Needs the owner's wording: bespoke themes are Professional-only. */}
         <AnchoredHeading as="h3" id="bespoke-theme">
           A bespoke theme that's authentically your identity
         </AnchoredHeading>
-        <p>Designed and built around who you are, at our bespoke rate.</p>
+        <p>
+          Designed and built around who you are, at our bespoke rate, for sites on Professional.
+        </p>
         <AnchoredHeading as="h3" id="address">
           Your own address
         </AnchoredHeading>

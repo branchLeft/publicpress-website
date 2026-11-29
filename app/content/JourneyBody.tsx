@@ -74,10 +74,9 @@ export function JourneyBody(): React.JSX.Element {
               Unmistakably yours.
             </AnchoredHeading>
             <div>
-              {/* DRAFT wording by an agent, for the owner to rewrite before merge (owner's answer to Q16, 28 Nov 2026). Needs the owner's wording: bespoke themes are Professional-only. */}
               <p>
-                A standard theme with your brand, or a bespoke theme that's authentically your
-                identity. On your own domain.
+                A standard theme with your brand, or on Professional, a bespoke theme that's
+                authentically your identity. On your own domain.
               </p>
               <MoreButton popup="yours">Your site, your way</MoreButton>
             </div>

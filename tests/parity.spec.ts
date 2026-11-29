@@ -5,8 +5,9 @@ import { expect, test, type Page } from '@playwright/test';
 // The page copy is the owner's approved launch copy and was ported character for
 // character. This compares the visible text of each page, as the server renders
 // it, with the text of the built pages the old static site served (committed
-// under tests/fixtures/reference/, byte for byte). The register block is the one
-// place the pages differ by design, so it is cut out of both before comparing.
+// under tests/fixtures/reference/, with the owner's later copy changes edited
+// in). The register block is the one place the pages differ by design, so it is
+// cut out of both before comparing.
 //
 // Runs with JavaScript disabled: the reference pages' own script would otherwise
 // add "#" links to the headings, and the text compared is the server's.
