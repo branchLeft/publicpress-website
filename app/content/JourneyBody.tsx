@@ -75,8 +75,8 @@ export function JourneyBody(): React.JSX.Element {
             </AnchoredHeading>
             <div>
               <p>
-                A standard theme with your brand, or a bespoke theme that's authentically your
-                identity. On your own domain.
+                A standard theme with your brand, or on Professional, a bespoke theme that's
+                authentically your identity. On your own domain.
               </p>
               <MoreButton popup="yours">Your site, your way</MoreButton>
             </div>
