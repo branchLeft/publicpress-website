@@ -80,8 +80,8 @@ export function GhostHostingBody(): React.JSX.Element {
             </AnchoredHeading>
             <div>
               <p>
-                Pick a standard theme and make it yours, or have one designed around you. Use your
-                own domain, or a free publicpress.co.uk address.
+                Pick a standard theme and make it yours, or on Professional, have one designed
+                around you. Use your own domain, or a free publicpress.co.uk address.
               </p>
               <MoreButton popup="yours">Your site, your way</MoreButton>
             </div>

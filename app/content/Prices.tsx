@@ -46,10 +46,12 @@ export function Prices(): React.JSX.Element {
               <p className="amount">from £65</p>
               <p className="per">a month, or from £650 a year</p>
               <p>
-                Everything in {ENTRY_TIER}. A dedicated machine running only your Ghost site. Up to
-                100,000 newsletter sends a month, or commit to more at-cost, or dynamic pricing over
-                that amount. Priority support, guided onboarding and 1 hour of hands-on help each
-                month.
+                Everything in {ENTRY_TIER}. More room for your site, growing as it does. Restore to
+                any point in the last 30 days, and Ghost upgrades that reach you last. Custom
+                themes: bring your own, or have one created and managed for you at our bespoke rate.
+                Up to 100,000 newsletter sends a month, or commit to more at-cost, or dynamic
+                pricing over that amount. Priority support, guided onboarding and 1 hour of hands-on
+                help each month, carried over for up to three months.
               </p>
             </div>
             <div className="price">
@@ -57,8 +59,8 @@ export function Prices(): React.JSX.Element {
               <p className="amount">£65/hr</p>
               <p className="per">or negotiable rates for public interest work</p>
               <p>
-                Themes, features, integrations and migrations. Substantial onboarding work can be
-                done at reduced rates for larger committed spend.
+                Features, integrations and migrations, and bespoke themes for sites on Professional.
+                Substantial onboarding work can be done at reduced rates for larger committed spend.
               </p>
             </div>
           </div>
