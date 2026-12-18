@@ -48,7 +48,6 @@
 /app/lib/pages.ts        @branchLeft/branchleft-admin
 /app/components/RegisterForm.tsx @branchLeft/branchleft-admin
 /app/components/DateNote.tsx @branchLeft/branchleft-admin
-/app/lib/sendRegisterEmail.server.ts @branchLeft/branchleft-admin
 /public/                 @branchLeft/branchleft-admin
 
 # Standards template lines (SYNC-1, standards v0.8.8): these five stay the final
