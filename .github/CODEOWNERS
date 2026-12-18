@@ -38,6 +38,11 @@
 /react-router.config.ts  @branchLeft/branchleft-admin
 /vite.config.ts          @branchLeft/branchleft-admin
 
+# Reader-facing pages, copy and public files: everything under app/ and public/.
+# Added after website#247, where a sub-processors page went out without an owner.
+/app/                    @branchLeft/branchleft-admin
+/public/                 @branchLeft/branchleft-admin
+
 # Standards template lines (SYNC-1, standards v0.8.8): these five stay the final
 # lines of this file.
 /.standardsignore        @branchLeft/branchleft-admin
