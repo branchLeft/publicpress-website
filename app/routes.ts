@@ -16,6 +16,10 @@ import { type RouteConfig, route } from '@react-router/dev/routes';
 export default [
   route('robots.txt', 'routes/robots.ts'),
   route('sitemap.xml', 'routes/sitemap.ts'),
+  // Unlisted: not linked from the nav or footer, and kept out of the sitemap
+  // (the sitemap is built from PAGES in app/lib/seo.ts). It must sit ahead of
+  // `:slug?`, which would otherwise answer it with the journey page.
+  route('sub-processors', 'routes/sub-processors.tsx'),
   route(':slug?', 'routes/site.tsx'),
   route('*', 'routes/site.tsx', { id: 'routes/site-deep' }),
 ] satisfies RouteConfig;
