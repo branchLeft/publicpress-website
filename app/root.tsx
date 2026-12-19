@@ -19,6 +19,7 @@ import './styles/ghost-anim.css';
 import './styles/popups.css';
 import './styles/register.css';
 import './styles/narrow.css';
+import './styles/sub-processors.css';
 
 export const links: Route.LinksFunction = () => [
   { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },

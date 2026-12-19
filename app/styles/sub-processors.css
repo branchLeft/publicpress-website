@@ -1,0 +1,45 @@
+/* Layout only for /sub-processors. Colours, fonts and the header, footer and
+   container come from the site's own styles. */
+.sp-page {
+  padding-block: 3rem 4rem;
+}
+.sp-head {
+  padding-block: 1rem 2.5rem;
+}
+.sp-head h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2.4rem, 8vw, 4.5rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--strong-blue);
+}
+.sp-head p {
+  margin: 0;
+}
+.sp-entry {
+  max-width: 44rem;
+  padding-block: 2.5rem;
+  border-top: 2px solid var(--ink);
+}
+.sp-entry dl {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0 0 1.25rem;
+}
+.sp-entry dl > div {
+  display: grid;
+  gap: 0.25rem;
+}
+.sp-entry dt {
+  font-weight: 500;
+}
+.sp-entry dd {
+  margin: 0;
+}
+@media (min-width: 40rem) {
+  .sp-entry dl > div {
+    grid-template-columns: 11rem minmax(0, 1fr);
+    gap: 1rem;
+  }
+}
