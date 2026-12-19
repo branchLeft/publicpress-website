@@ -7,7 +7,7 @@ import {
 
 export function meta() {
   return [
-    { title: 'Sub-processors — branchLeft' },
+    { title: 'Sub-processors — PublicPress' },
     {
       name: 'description',
       content: 'The sub-processors branchLeft uses to process personal data.',
