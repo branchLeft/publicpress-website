@@ -22,7 +22,12 @@ export function nextCompact(compact: boolean, scrollY: number): boolean {
  * (journey.css moves the bar with transforms), so compacting moves nothing on
  * the page and cannot shift the scroll back across the threshold.
  */
-export function SiteHeader(): React.JSX.Element {
+export function SiteHeader({
+  registerHref = '#register',
+}: {
+  /** Where "Register interest" goes. Pages other than the home page pass `/#register`. */
+  readonly registerHref?: string;
+} = {}): React.JSX.Element {
   const [compact, setCompact] = React.useState(false);
   React.useEffect(() => {
     const update = (): void => setCompact((was) => nextCompact(was, window.scrollY));
@@ -36,7 +41,7 @@ export function SiteHeader(): React.JSX.Element {
         <a className="logo" href="#top" aria-label="PublicPress, back to top">
           <Wordmark />
         </a>
-        <a className="btn" href="#register">
+        <a className="btn" href={registerHref}>
           Register interest
         </a>
       </div>

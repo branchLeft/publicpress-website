@@ -53,7 +53,7 @@ function SubProcessorSection({ entry }: { entry: SubProcessor }) {
 export default function SubProcessors() {
   return (
     <>
-      <SiteHeader />
+      <SiteHeader registerHref="/#register" />
       <main className="wrap sp-page">
         <header className="sp-head">
           <h1>Sub-processors</h1>

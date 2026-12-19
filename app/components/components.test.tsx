@@ -188,6 +188,12 @@ describe('small components', () => {
     expect(html).toContain('aria-label="PublicPress, back to top"');
   });
 
+  it('from another page, the header register link goes to the home page form', async () => {
+    const html = await renderRoute(<SiteHeader registerHref="/#register" />);
+    expect(html).toContain('<a class="btn" href="/#register">Register interest</a>');
+    expect(html).toContain('<a class="logo" href="#top"');
+  });
+
   it('the header compacts past 80px and, once compact, relaxes only above 40px', () => {
     expect(nextCompact(false, COMPACT_AFTER_PX)).toBe(false);
     expect(nextCompact(false, COMPACT_AFTER_PX + 1)).toBe(true);
