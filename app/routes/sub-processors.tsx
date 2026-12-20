@@ -1,3 +1,5 @@
+import { SiteHeader } from '~/components/SiteHeader';
+import { Footer } from '~/content/Footer';
 import {
   type Stated,
   type SubProcessor,
@@ -23,17 +25,24 @@ function LocationValue({ location }: { location: Stated }) {
 
 function SubProcessorSection({ entry }: { entry: SubProcessor }) {
   return (
-    <section id={entry.id}>
+    <section className="sp-entry" id={entry.id}>
       <h2>{entry.name}</h2>
-      <p>
-        <strong>What it does:</strong> {entry.purpose}
-      </p>
-      <p>
-        <strong>Personal data:</strong> {entry.data}
-      </p>
-      <p>
-        <strong>Where:</strong> <LocationValue location={entry.location} />
-      </p>
+      <dl>
+        <div>
+          <dt>What it does:</dt>
+          <dd>{entry.purpose}</dd>
+        </div>
+        <div>
+          <dt>Personal data:</dt>
+          <dd>{entry.data}</dd>
+        </div>
+        <div>
+          <dt>Where:</dt>
+          <dd>
+            <LocationValue location={entry.location} />
+          </dd>
+        </div>
+      </dl>
       {entry.notes.map((note) => (
         <p key={note}>{note}</p>
       ))}
@@ -43,15 +52,19 @@ function SubProcessorSection({ entry }: { entry: SubProcessor }) {
 
 export default function SubProcessors() {
   return (
-    <main>
-      <header>
-        <h1>Sub-processors</h1>
-        <p>Last updated: {formatRegisterUpdated()}</p>
-      </header>
+    <>
+      <SiteHeader registerHref="/#register" />
+      <main className="wrap sp-page">
+        <header className="sp-head">
+          <h1>Sub-processors</h1>
+          <p>Last updated: {formatRegisterUpdated()}</p>
+        </header>
 
-      {SUBPROCESSORS.map((entry) => (
-        <SubProcessorSection key={entry.id} entry={entry} />
-      ))}
-    </main>
+        {SUBPROCESSORS.map((entry) => (
+          <SubProcessorSection key={entry.id} entry={entry} />
+        ))}
+      </main>
+      <Footer />
+    </>
   );
 }
