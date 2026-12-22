@@ -195,6 +195,31 @@ test('the mail tabs switch panels by click and by arrow keys', async ({ page }) 
   await expect(mg).toBeVisible();
 });
 
+for (const { tab, panel } of [
+  { tab: 'Our mail server', panel: '#mail-mx' },
+  { tab: 'Sweego', panel: '#mail-sw' },
+  { tab: 'Mailgun', panel: '#mail-mg' },
+]) {
+  test(`on a phone the ${tab} prices are reached and scrolled from the keyboard`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.goto('/');
+    await hydrated(page);
+    await page.getByRole('tab', { name: tab }).click();
+    const block = page.locator(`${panel} > .scroll`);
+
+    await page.keyboard.press('Tab');
+    await expect(block).toBeFocused();
+    await expect(block).toHaveAccessibleName(tab);
+    // Chromium focuses a scrolling block by itself; Safari needs the tab stop.
+    await expect(block).toHaveAttribute('tabindex', '0');
+
+    await page.keyboard.press('ArrowRight');
+    await expect.poll(() => block.evaluate((node) => node.scrollLeft)).toBeGreaterThan(0);
+  });
+}
+
 test('the ghost animation arms and plays when scrolled into view', async ({ page }) => {
   await page.goto('/');
   await hydrated(page);
