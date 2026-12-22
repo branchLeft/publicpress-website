@@ -100,7 +100,7 @@ export function Prices(): React.JSX.Element {
                 to continually improving the mail server's reputation and deliverability, and you
                 can track it in our client portal and switch at any time.
               </p>
-              <div className="scroll">
+              <div className="scroll" role="region" aria-labelledby="tab-mx" tabIndex={0}>
                 <table>
                   <thead>
                     <tr>
@@ -148,7 +148,7 @@ export function Prices(): React.JSX.Element {
                 We hold one plan with Sweego and your emails draw from it, so there is no Sweego
                 account for you to manage and you pay for what you send.
               </p>
-              <div className="scroll">
+              <div className="scroll" role="region" aria-labelledby="tab-sw" tabIndex={0}>
                 <table>
                   <thead>
                     <tr>
@@ -194,7 +194,7 @@ export function Prices(): React.JSX.Element {
                 Already have a Mailgun plan? Bring it and pay Mailgun directly. We support it
                 because it's the default that Ghost supports, but we don't set it up for you.
               </p>
-              <div className="scroll">
+              <div className="scroll" role="region" aria-labelledby="tab-mg" tabIndex={0}>
                 <table>
                   <thead>
                     <tr>
