@@ -136,11 +136,9 @@ export function Prices(): React.JSX.Element {
               hidden={selected !== 'sw'}
             >
               <p>
-                <b>A unique integration:</b> we're not aware of any other Ghost hosting company that
-                offers integration with an alternative to Mailgun. Enables the quality of service of
-                a third-party email provider but from Sweego, an EU-based email provider closer
-                aligned with our values. Higher-reliability delivery at Sweego's price on top of
-                your plan.
+                The quality of service of a third-party email provider, but from Sweego, an EU-based
+                email provider closer aligned with our values. Higher-reliability delivery at
+                Sweego's price on top of your plan.
               </p>
               <p>
                 We hold one plan with Sweego and your emails draw from it, so there is no Sweego
