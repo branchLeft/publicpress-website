@@ -94,11 +94,9 @@ export function Prices(): React.JSX.Element {
               hidden={selected !== 'mx'}
             >
               <p>
-                <b>A bespoke, unique offering:</b> we're not aware of any other Ghost hosting
-                company that offers a sovereign mail server alongside it. Built in, on our own
-                independent infrastructure. Nothing else to sign up to or pay for. We are committed
-                to continually improving the mail server's reputation and deliverability, and you
-                can track it in our client portal and switch at any time.
+                Built in, on our own independent infrastructure. Nothing else to sign up to or pay
+                for. We are committed to continually improving the mail server's reputation and
+                deliverability, and you can track it in our client portal and switch at any time.
               </p>
               <div className="scroll" role="region" aria-labelledby="tab-mx" tabIndex={0}>
                 <table>
