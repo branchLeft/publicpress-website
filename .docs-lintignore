@@ -1,1 +1,2 @@
-tests/fixtures/reference/*	DL001	# saved copies of the live pages: the approved page text names the founder, and the parity test compares it word for word
+tests/fixtures/reference/index.html	DL001	# a saved copy of a live page: its approved text names the founder, and the parity test compares it word for word
+tests/fixtures/reference/ghost-hosting.html	DL001	# a saved copy of a live page: its approved text names the founder, and the parity test compares it word for word
