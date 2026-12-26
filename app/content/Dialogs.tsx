@@ -337,10 +337,9 @@ export function Dialogs(): React.JSX.Element {
                 <b>Why:</b> your journalism should not depend on the companies it may need to report
                 on. Your live site runs in German data centres that Hetzner powers from renewable
                 sources. So that your backups survive even if Hetzner has a catastrophe, a second
-                copy goes to OVHcloud in London, locked so that nobody, including us, can change or
-                delete it for 14 days. One exception to residency: our image check sends Arachnid a
-                fingerprint of an image, never the image itself, and the fingerprint cannot be used
-                to reconstruct an image.
+                copy goes to OVHcloud in London. One exception to residency: our image check sends
+                Arachnid a fingerprint of an image, never the image itself, and the fingerprint
+                cannot be used to reconstruct an image.
               </p>
             </div>
           </div>
