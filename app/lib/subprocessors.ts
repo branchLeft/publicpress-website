@@ -1,6 +1,6 @@
 /** The public sub-processor list for /sub-processors. */
 
-export const REGISTER_UPDATED = { year: 2026, month: 12, day: 16 } as const;
+export const REGISTER_UPDATED = { year: 2026, month: 12, day: 22 } as const;
 
 /** A field that is stated, or one still being confirmed. */
 export type Stated =
@@ -35,14 +35,15 @@ export const SUBPROCESSORS: readonly SubProcessor[] = [
       'Hosting for branchLeft services: Ghost instances, the database, media object storage, and the outbound-mail delivery host.',
     data: 'Data held in the Ghost instances and database, media files, and outbound mail while it is delivered.',
     location: stated('Germany (data centres in Germany)'),
-    notes: ['No international transfer applies to this hosting.'],
+    notes: [
+      'Processing stays in the EEA: a German company with Germany-based data centres, so no international-transfer step applies to this hosting.',
+    ],
   },
   {
     id: 'ovhcloud',
     name: 'OVHcloud',
-    purpose:
-      'Object storage for the second copy of backups, held off the primary host, and branchLeft document storage.',
-    data: 'Encrypted database dumps, copies of media files, and branchLeft document storage.',
+    purpose: 'Object storage for the second copy of backups, held off the primary host.',
+    data: 'Encrypted database dumps and copies of media files. OVHcloud holds only encrypted backups.',
     location: stated('London, United Kingdom'),
     notes: [
       'This is the second copy of backups, held in the United Kingdom. The first copy is held with Hetzner, in the European Union.',
@@ -54,8 +55,10 @@ export const SUBPROCESSORS: readonly SubProcessor[] = [
     purpose:
       "Outbound email provider for Ghost's transactional and newsletter email, for a tenant that chooses it.",
     data: 'Message data for the transactional and newsletter email sent through it.',
-    location: BEING_CONFIRMED,
-    notes: ['How long Sweego keeps message data: being confirmed.'],
+    location: stated('France (data centres in France)'),
+    notes: [
+      'Sweego does not publish how long it keeps message data. Its data processing agreement keeps personal data while the service runs, then deletes or returns it, as the customer chooses.',
+    ],
   },
 ];
 
