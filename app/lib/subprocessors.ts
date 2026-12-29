@@ -35,9 +35,7 @@ export const SUBPROCESSORS: readonly SubProcessor[] = [
       'Hosting for branchLeft services: Ghost instances, the database, media object storage, and the outbound-mail delivery host.',
     data: 'Data held in the Ghost instances and database, media files, and outbound mail while it is delivered.',
     location: stated('Germany (data centres in Germany)'),
-    notes: [
-      'Processing stays in the EEA: a German company with Germany-based data centres, so no international-transfer step applies to this hosting.',
-    ],
+    notes: ['A restricted transfer to Germany (EEA), covered by UK adequacy regulations.'],
   },
   {
     id: 'ovhcloud',
