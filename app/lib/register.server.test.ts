@@ -1,5 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
+// These cover the form as it is with the switches off; components/phase-flags.test.tsx covers them on.
+vi.mock('../content/phase', () => ({ PHASE_TAG: 'off', INTEREST_CHECKBOX_ENABLED: false }));
 vi.mock('./sendRegisterEmail.server', () => ({
   sendRegisterEmail: vi.fn(),
 }));

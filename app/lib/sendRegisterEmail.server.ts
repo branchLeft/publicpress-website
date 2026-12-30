@@ -11,6 +11,8 @@ export type RegisterSubmission = {
   readonly organisation: string;
   readonly publishing: string;
   readonly page: RegisterPage;
+  /** The interest checkbox. Absent while its switch is off. */
+  readonly interest?: boolean;
 };
 
 export const REGISTER_TO_ADDRESS = 'info@branchleft.co.uk';
@@ -40,6 +42,9 @@ export function buildRegisterText(submission: RegisterSubmission): string {
     'What do you publish on today?',
     field(submission.publishing),
     '',
+    ...(submission.interest === undefined
+      ? []
+      : [`Interest box ticked: ${submission.interest ? 'yes' : 'no'}`, '']),
     `Page: ${submission.page}`,
     '------------------------------',
     '(Reply-To is already set to the sender: hit reply.)',
