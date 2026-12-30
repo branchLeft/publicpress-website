@@ -22,6 +22,8 @@ export type RegisterValues = {
   readonly email: string;
   readonly organisation: string;
   readonly publishing: string;
+  /** The interest checkbox. Absent while its switch is off. */
+  readonly interest?: boolean;
 };
 
 export const EMPTY_VALUES: RegisterValues = {

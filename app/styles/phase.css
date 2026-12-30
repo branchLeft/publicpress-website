@@ -1,0 +1,47 @@
+/*
+ * The alpha and beta tag and the interest checkbox. root.tsx links this sheet
+ * only while a switch in content/phase.ts is on.
+ */
+.phase-tag {
+  display: inline-block;
+  margin: 0 0 1.5rem;
+  padding: 0.45rem 0.9rem;
+  font: 400 1rem/1.3 var(--mono);
+  color: var(--ink);
+  background: var(--paper);
+  border: 2px solid var(--pink);
+  border-radius: 999px;
+  box-shadow: 0 0 0.75rem var(--pink);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .phase-tag {
+    animation: phase-glow 2.4s ease-in-out infinite;
+  }
+}
+
+@keyframes phase-glow {
+  50% {
+    box-shadow: 0 0 0.2rem var(--pink);
+  }
+}
+
+.reg-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font: 500 1rem/1.3 var(--sans);
+}
+
+.reg-check input {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0;
+  accent-color: var(--ink);
+}
+
+.reg-check input:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}

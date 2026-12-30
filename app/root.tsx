@@ -11,6 +11,7 @@ import {
 import type { Route } from './+types/root';
 import courierPrimeWoff2 from '~/assets/fonts/courier-prime.woff2?url';
 import jostWoff2 from '~/assets/fonts/jost.woff2?url';
+import { INTEREST_CHECKBOX_ENABLED, PHASE_TAG } from '~/content/phase';
 import { buildSecurityHeaders } from '~/lib/security-headers';
 import './styles/site.css';
 import './styles/journey.css';
@@ -20,6 +21,7 @@ import './styles/popups.css';
 import './styles/register.css';
 import './styles/narrow.css';
 import './styles/sub-processors.css';
+import phaseCss from './styles/phase.css?url';
 
 export const links: Route.LinksFunction = () => [
   { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
@@ -33,6 +35,9 @@ export const links: Route.LinksFunction = () => [
     href: courierPrimeWoff2,
     crossOrigin: 'anonymous',
   },
+  ...(PHASE_TAG !== 'off' || INTEREST_CHECKBOX_ENABLED
+    ? [{ rel: 'stylesheet', href: phaseCss }]
+    : []),
 ];
 
 /**

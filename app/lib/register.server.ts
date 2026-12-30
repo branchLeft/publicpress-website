@@ -1,5 +1,6 @@
 import { data } from 'react-router';
 
+import { INTEREST_CHECKBOX_ENABLED } from '../content/phase';
 import { SITE_ORIGIN } from './pages';
 import {
   EMAIL_MAX_LENGTH,
@@ -154,6 +155,7 @@ export async function submitRegister(request: Request, now: number = Date.now())
     email: formString(formData, 'email').trim(),
     organisation: formString(formData, 'organisation').trim(),
     publishing: formString(formData, 'publishing').trim(),
+    ...(INTEREST_CHECKBOX_ENABLED && { interest: formData.get('interest') === 'on' }),
   };
   const honeypot = formString(formData, HONEYPOT_FIELD_NAME);
   const renderedAt = renderedAtOf(formData);

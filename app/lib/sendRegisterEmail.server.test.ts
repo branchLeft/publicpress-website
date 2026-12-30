@@ -156,3 +156,24 @@ describe('test mode', () => {
     expect(sendMail).not.toHaveBeenCalled();
   });
 });
+
+describe('the interest box line', () => {
+  const base = {
+    name: 'Ada',
+    email: 'ada@example.com',
+    organisation: '',
+    publishing: '',
+    page: '/',
+  } as const;
+
+  it('is absent while the box is not offered', () => {
+    expect(buildRegisterText(base)).not.toContain('Interest box');
+  });
+
+  it.each([
+    [true, 'yes'],
+    [false, 'no'],
+  ])('records a box ticked %s', (interest, word) => {
+    expect(buildRegisterText({ ...base, interest })).toContain(`Interest box ticked: ${word}\n`);
+  });
+});

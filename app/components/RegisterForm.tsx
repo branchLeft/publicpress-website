@@ -2,6 +2,8 @@ import * as React from 'react';
 import { Form, useActionData, useLocation, useNavigation } from 'react-router';
 
 import { useSite } from '~/components/SiteContext';
+import { PhaseTag } from '~/content/PhaseTag';
+import { INTEREST_CHECKBOX_ENABLED, PHASE_TAG } from '~/content/phase';
 import { REGISTER_FAILURE_MESSAGE, REGISTER_SUCCESS_MESSAGE } from '~/content/register-messages';
 import {
   EMAIL_MAX_LENGTH,
@@ -42,6 +44,7 @@ export function RegisterForm(): React.JSX.Element {
 
   return (
     <>
+      {PHASE_TAG !== 'off' && <PhaseTag phase={PHASE_TAG} />}
       {registeredNow ? (
         <p className="reg-status reg-status--ok" role="status">
           {REGISTER_SUCCESS_MESSAGE}
@@ -106,6 +109,12 @@ export function RegisterForm(): React.JSX.Element {
               defaultValue={values.publishing}
             />
           </div>
+          {INTEREST_CHECKBOX_ENABLED && (
+            <label className="reg-check">
+              <input type="checkbox" name="interest" defaultChecked={values.interest} />
+              INTEREST_CHECKBOX_LABEL
+            </label>
+          )}
           {failed && (
             <p className="reg-status reg-status--error" role="alert">
               {REGISTER_FAILURE_MESSAGE}
